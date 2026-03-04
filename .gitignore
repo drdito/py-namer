@@ -1,0 +1,73 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Temporary / build files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Project-specific temp folders (your clipper output)
+temp_clips/
+debug_subs/
+raw_subs/
+raw_files/               # ← only if you don't want to commit test data
+sub_cache/
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# OS / filesystem junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Dependency management
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment variables / secrets
+.env
+.env.local
+.env.*.local
+
+# Optional: if you ever add Jupyter notebooks during development
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Optional: if you add tests later
+htmlcov/
+.coverage.*
+.tox/
+nox/
+.pdm-build/
+
+# Keep this if you want to avoid committing large media/test files
+*.mkv
+*.mp4
+*.srt
+*.ass
+*.idx
+*.sub
